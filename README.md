@@ -18,11 +18,11 @@ I am a 2024 Computer Science and Engineering graduate from Lovely Professional U
 
 **Frontend:** HTML, CSS, React, Bootstrap
 
-**Backend:** Spring Boot, Node.js, Express.js
+**Backend:** Spring Boot, Node.js
 
 **Databases:** MySQL, PostgreSQL, MongoDB
 
-**Tools:** Git, GitHub, Postman, VS Code
+**Tools:** Git, GitHub
 
 ## Featured Projects
 
